@@ -167,7 +167,7 @@ A workflow must go through all its steps to be finalized. For language tasks, th
 
 ### Workflow initialization
 
-After creating a workflow, the current step is **INIT** (or **pending**), which means the workflow is on hold and has not started yet. The NPM is responsible for a couple of actions before any language tasks can take place, namely the NPM must:
+After creating a workflow, the current step is **INIT** (or **pending**), which means the workflow is on hold and has not started yet. Before any language tasks can take place, the NPM must:
 
 - Move the workflow to the **setup** step, so that all OmegaT projects are created and configured accordingly (see [Projects](05_projects.md)).
 - After setup is complete, move the workflow to the step after **setup**, so that the task associated with that step may be performed.
@@ -179,10 +179,10 @@ After creating a workflow, the current step is **INIT** (or **pending**), which 
 
 The workflow list supports selecting multiple rows and applying an action to all of them. The selection applies only to the rows currently visible in the list. 
 
-The actions available to apply in bulk are the following: 
+The following actions can be applied in bulk: 
 
 - **Move to next step**: Moves all the selected workflows to the next step.
-- **Set step**: Moves all the selected workflows to any step in the workflow (not necessarily the next or the previous one). This operation requires the selected workflows to have a uniform workflow type.
+- **Set step**: Moves all the selected workflows to any step in the workflow (not necessarily the next or the previous one). This operation requires the selected workflows to be of the same workflow type.
 
 
 ![Bulk workflow transitions](_assets/img/page-20.png)

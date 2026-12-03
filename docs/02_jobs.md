@@ -4,7 +4,7 @@ Translation requests from users or clients are organized in "jobs". This section
 
 ## Understanding jobs
 
-When a batch is released by the survey platform, it is sent to cAliper with the list of expected target locales and associated information. cAliper registers it as a job with a status indicating that it is available for processing.
+When a batch is released by the survey platform, it is sent to cAliper with the list of expected target locales and associated information. cAliper registers the request as a job with a status indicating that it is available for processing.
 
 ![Send batch to create job](_assets/img/caliper-api-3.png)
 

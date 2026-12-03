@@ -14,7 +14,7 @@ Certain transitions (when the current step is not an OmegaT step) can only be tr
 The NPM must move the workflow forward to start language tasks.
 ///
 
-Select **Next step** to move one or more workflows forward. This can be done for one workflow alone or in bulk for several workflows. See the [Workflows > Actions](03_workflows.md#actions) section for more details.
+Select **Next step** to move one or more workflows forward to the next step. This can be done for one workflow alone or in bulk for several workflows. See the [Workflows > Actions](03_workflows.md#actions) section for more details.
 
 ## Transitions after language tasks
 
@@ -45,7 +45,7 @@ Or for example, if the linguist has some difficulty connecting to cAliper from O
 
 On the other hand, besides transitions to and from **step**, any other tasks that are not OmegaT steps can only be finalized in the workflow manager.
 
-Select **Next step** to move one or more workflows forward. This can be done for one workflow alone or in bulk for several workflows. See the [Workflows > Actions](03_workflows.md#actions) section for more details.
+Select **Next step** to move one or more workflows forward to the next step. This can be done for one workflow alone or in bulk for several workflows. See the [Workflows > Actions](03_workflows.md#actions) section for more details.
 
 <!-- ![Workflow list with individual next-step actions](_assets/img/page-17.png) -->
 

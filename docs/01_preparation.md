@@ -48,9 +48,9 @@ For each configurable step, the PA can:
 - indicate whether it is an **OmegaT** step
 - activate or deactivate it
 
-A step marked **required** cannot be skipped manually by the NPM in the TMS. It must be completed in OmegaT (or moved by the PA if needed).
+A step marked as **required** cannot be skipped manually by the NPM in cAliper. A required step must be completed in OmegaT (or, alternatively, skipped by the PA if needed).
 
-The **OmegaT** option must be checked for every step that represents a language task (to be performed in OmegaT). This may include tasks like translation (where the target version must be produced) or review, verification, adjudication and the like (where the target version may be edited). Steps that are administrative and do not involve an OmegaT task should not be marked as OmegaT steps.
+The **OmegaT** option must be checked for every step that represents a language task (to be performed in OmegaT). This may include tasks where the target version must be produced, such as translation, or tasks where the target version may be edited, such as review, verification or adjudication. Steps that are administrative and do not involve an OmegaT task should not be marked as OmegaT steps.
 
 !!! warning 
     The exact field names in the workflow type creation form may vary with the current interface. 
@@ -71,7 +71,7 @@ To create or maintain a workflow type:
 4. Configure the steps between the fixed `setup` and `DONE` steps, adding, removing or sorting them as suitable.
 5. For each language task step, select **OmegaT**. 
 6. Mark **required** :material-shield: if you do not want the NPM to be able to skip the step manually.
-6. Save the workflow type and ensure that it is active if it should be available to NPMs for new workflows.
+6. Save the workflow type and ensure that it is active to make it available to NPMs.
 
 
 
@@ -92,9 +92,9 @@ The PA defines the roles that are available in the system and their scopes.
 !!! example inline end
     If the PA created role `reviser` for step "revision" in a certain workflow type, when the NPM creates a workflow for locale `qpm-IS` based on that workflow type, that workflow will have user `qpm-IS_reviser` assigned to step "revision".
 
-The PA defines roles and assigns them to the steps of a workflow type. When a NPM creates workflows, specific users for that workflow are created based on the roles pre-defined by the PA. Users created for a specific workflow will have access to that workflow (i.e. to the batch in that locale) but not to other workflows. On the other hand, the NPM can add other existing users to a workflow if needed.
+The PA defines roles and assigns them to the steps of a workflow type. When a NPM creates workflows, specific users are automatically created (or added, if they already exist) based on the roles pre-defined by the PA. Users created for a specific workflow will have access to that workflow only (i.e. to the batch in that locale) but not to other workflows. On the other hand, the NPM can also add existing users to a new workflow if needed.
 
-In a nutshell, the PA defines roles and roles become users when NPM creates workflows.
+In a nutshell, the PA defines roles at the workflow type level and these roles become workflow-specific users when NPM creates a workflow.
 
 <!-- todo: Managing roles and users -->
 

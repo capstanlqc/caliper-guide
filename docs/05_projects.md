@@ -51,7 +51,7 @@ The user imports credentials in **Tools** > **Manage credentials**.
 
 ## Project access
 
-After importing the credentials, OmegaT can now authenticate to the TMS when the user downloads the team project using **Project > Download Team Project**. After the project has been downloaded, the user performs the assigned task.
+After importing the credentials, OmegaT can now authenticate to cAliper when the user downloads the team project using **Project > Download Team Project**. After the project has been downloaded, the user performs the assigned task.
 
 <!-- ![OmegaT Download Team Project command](_assets/img/page-25.png) -->
 ![Download project](_assets/img/omt-dl-proj.gif)
@@ -60,7 +60,7 @@ The user downloads the project in **Project** > **Download Team Project**.
 ///
 
 !!! info 
-    Only the user assigned to the current step in the workflow can access the project. Users assigned to other steps cannot access the project (anymore or not yet), which prevents collision of tasks. Different users assigned to the same step can, however, access the team project at the same time and team up to accomplish the task.
+    Only the user assigned to the current step in the workflow can access the project. Users assigned to other steps cannot access the project at this stage, which prevents collision of tasks. However, different users can be assigned to the same step and access the team project at the same time and team up to carry out the task.
 
 ## Finalising a task
 
